@@ -1,3 +1,8 @@
+# rlppinv 1.1.0
+
+## Changes
+rhub::
+
 # rlppinv 1.0.0
 
 ## Changes
