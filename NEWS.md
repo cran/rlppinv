@@ -1,7 +1,13 @@
+# rlppinv 2.0.0
+
+## Changes
+* Synchronized the package with `rclsp` 2.0.0.
+
 # rlppinv 1.1.0
 
 ## Changes
-rhub::
+* Updated the minimum R version to R 4.3 to match CVXR 1.8.x requirements.
+* Synchronized the package with `rclsp` 1.1.0.
 
 # rlppinv 1.0.0
 
